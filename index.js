@@ -6,12 +6,12 @@ app.listen(port, () => {
     console.log(`El servidor funciona o esta en el puerto ${port} `);
 })
 
-app.get('/cancion-favorita', (req, res) => {
+app.get('/album-favorito', (req, res) => {
         res.json({
-            cancion: 'яд',
+            albun: 'Источник',
             artista: 'Erika Lundomoen',
             miNombre: 'Dorbal Emilio Aldana Ramos',
-            descripcion: 'Se que es algo rara la cancionpero me gusta :>'
+            descripcion: 'Se que es algo raro el album pero me gusta :>'
         })
     }
 )
